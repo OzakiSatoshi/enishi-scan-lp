@@ -27,6 +27,8 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 .plan__table th,.plan__table td{display:table-cell;width:auto;padding:.8rem .5rem .8rem 0;font-size:.95rem}
 .plan__table tbody th{color:var(--color-ink);font-weight:700}
 .policy{margin:var(--space-3) 0 0;font-size:.9rem}.policy a{color:var(--color-accent-ink);text-decoration:underline;text-underline-offset:3px}
+.steps h4{font-family:var(--font-sans);font-size:1.05rem;font-weight:700;letter-spacing:0}.steps p{margin:.35rem 0 0;color:var(--color-ink-muted)}
+.faq a{color:var(--color-accent-ink);text-decoration:underline;text-underline-offset:3px}
 .split{display:grid;gap:var(--space-5);align-items:center}
 @media(min-width:900px){.split{grid-template-columns:1fr 1fr}}
 .photo{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--color-rule);border-radius:var(--radius-md)}
@@ -80,13 +82,29 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 <section id="flow" class="section"><div class="container">
 <div class="head"><p class="eyebrow">Flow</p><h2>ご利用の流れ</h2></div>
 <div class="grid-3">
-<article class="card"><p class="meta-num">01 / 03</p><div class="rule"></div><h3>名刺を送る</h3><p class="muted">お申し込みのあと、ご案内する住所へ名刺をお送りください。束のままでかまいません。</p></article>
+<article class="card"><p class="meta-num">01 / 03</p><div class="rule"></div><h3>名刺を送る</h3><p class="muted">お申し込みのあと、メールでご案内する送り先へ名刺をお送りください。束のままでかまいません。</p></article>
 <article class="card"><p class="meta-num">02 / 03</p><div class="rule"></div><h3>スキャンする</h3><p class="muted">担当者が両面をスキャンし、向きやかすれを目で確かめます。</p></article>
 <article class="card"><p class="meta-num">03 / 03</p><div class="rule"></div><h3>データが届く</h3><p class="muted">届いたPDFを、えにしの「名刺を読み取る」で選ぶと、AIが読み取って登録します。名刺は郵送でお返しします。</p></article>
 </div>
 <div class="photos"><img class="photo" src="img/envelope.jpg" width="1200" height="675" loading="lazy" alt="封筒に入れた名刺の束"><img class="photo" src="img/scanner.jpg" width="1200" height="675" loading="lazy" alt="名刺をスキャナーに通しているところ"></div>
-<div class="prose mt-6"><h3>データの受け取りには、共有フォルダを使います</h3>
-<p class="muted mt-2">Google ドライブか OneDrive に名刺用のフォルダを作り、担当者と共有していただきます。使ったことがない方には、ほかの渡し方をご案内します。</p></div>
+<div class="prose mt-6"><h3>お申し込みから、名刺が戻るまで</h3>
+<ol class="editorial-list steps mt-4">
+<li class="editorial-list__item"><span class="editorial-list__num">01</span><div class="editorial-list__body"><h4>申し込む</h4><p>お申し込みの画面で枚数の目安を選び、お支払いください。</p></div></li>
+<li class="editorial-list__item"><span class="editorial-list__num">02</span><div class="editorial-list__body"><h4>ご案内のメールが届く</h4><p>名刺の送り先と、データを受け取るフォルダの作り方をお知らせします。送り先の住所は、お申し込みいただいた方にだけお伝えします。<span class="tbd">お申し込みから2営業日以内（仮）</span></p></div></li>
+<li class="editorial-list__item"><span class="editorial-list__num">03</span><div class="editorial-list__body"><h4>データを受け取るフォルダを用意する</h4><p>Google ドライブか OneDrive に名刺用のフォルダを作り、担当者と共有します。使ったことがない方には、ほかの渡し方をご案内します。</p></div></li>
+<li class="editorial-list__item"><span class="editorial-list__num">04</span><div class="editorial-list__body"><h4>名刺を送る</h4><p>お名前とおおよその枚数を書いたメモを添えて、封筒か箱でお送りください。届いたら、受け取りのメールをお送りします。</p></div></li>
+<li class="editorial-list__item"><span class="editorial-list__num">05</span><div class="editorial-list__body"><h4>データが届く</h4><p>スキャンが終わると、フォルダにPDFを置いてメールでお知らせします。えにしの「名刺を読み取る」でPDFを選ぶと、AIが読み取って登録します。</p></div></li>
+<li class="editorial-list__item"><span class="editorial-list__num">06</span><div class="editorial-list__body"><h4>名刺が戻る</h4><p>名刺を郵送でお返しし、追跡番号をメールでお知らせします。読み込みが終わったら、フォルダの共有をやめてください。</p></div></li>
+</ol>
+<h3 class="mt-6">名刺の送り方</h3>
+<table class="info-table plan__table"><thead><tr><th scope="col">送り方</th><th scope="col">送料（税込）</th><th scope="col">目安</th></tr></thead><tbody>
+<tr><th scope="row">クリックポスト</th><td>240円</td><td>厚さ3cmまで</td></tr>
+<tr><th scope="row">レターパックライト</th><td>430円</td><td>厚さ3cmまで</td></tr>
+<tr><th scope="row">レターパックプラス</th><td>600円</td><td>3cmを超えるとき</td></tr>
+</tbody></table>
+<div class="notes"><p>※ どれも追跡番号が付きます。送料は2026年12月時点の日本郵便の料金です。</p>
+<p>※ 名刺の束は、重ねずに横に並べると薄くなります。</p>
+<p>※ どれも、配送中の紛失や破損の補償はありません。補償が必要な方は、ゆうパックなどをお使いください。</p></div></div>
 </div></section>
 
 <section id="price" class="section section--surface"><div class="container">
@@ -137,7 +155,8 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 <details><summary>一度に全部、えにしに読み込めますか？</summary><p>プランごとに、月の上限があります（無料お試し中は50枚、Solo は200枚、Pro は500枚、Business は2,000枚）。上限を超える分は、翌月以降に分けて読み込んでいただきます。</p></details>
 <details><summary>無料お試し中でも頼めますか？</summary><p>はい。ただし、無料お試し中にえにしで読み込めるのは、月50枚までです。残りの名刺は、有料プランをお申し込みいただくと読み込めます。お試し期間（初回60日間）が終わったあとも使うには、有料プランが必要です。</p></details>
 <details><summary>すでにえにしを使っています。代行だけ頼めますか？</summary><p>はい。代行だけのお申し込みも用意します。</p></details>
-<details><summary>名刺はどうやって送ればいいですか？</summary><p>追跡番号が付くクリックポストやレターパックが便利です。送り先の住所は、お申し込みのあとにご案内します。</p></details>
+<details><summary>名刺はどうやって送ればいいですか？</summary><p>追跡番号が付くクリックポストやレターパックが便利です。くわしくは<a href="#flow">ご利用の流れ</a>をご覧ください。</p></details>
+<details><summary>送り先の住所を、先に教えてもらえますか？</summary><p>送り先は、お申し込みいただいた方にだけメールでお知らせしています。お申し込みの前には、ご案内していません。</p></details>
 </div></div></section>
 
 <section class="section cta"><div class="container"><div class="cta__inner">
