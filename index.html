@@ -17,7 +17,6 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 .tbd{background:#fff1c2;color:var(--color-ink);box-shadow:inset 0 -2px #b98500;padding:0 .25em}
 .draft{background:var(--color-ink);color:var(--color-bg);font-size:.85rem;line-height:1.7;padding:.6rem 0}
 .draft .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 1.5rem}
-.draft a{color:var(--color-accent);text-decoration:underline;text-underline-offset:3px}
 .btn--wait{background:var(--color-rule);border:1px solid var(--color-rule-strong);color:var(--color-ink-muted);cursor:default}
 .hero__price{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1rem;margin:0}
 .hero__price b{font-family:var(--font-serif);font-size:clamp(2.4rem,6vw,3.25rem);line-height:1.2;color:var(--color-accent-ink)}
@@ -36,25 +35,10 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 .faq p{margin:.75rem 0 0;color:var(--color-ink-muted)}
 .prose .info-table{margin-top:var(--space-4)}
 .footer__heading+.footer__address+.footer__heading{margin-top:1.25rem}
-/* 確認欄（承認が済んだら、上の帯とこの節と、script の確認欄の分を外す） */
-#check{border-top:6px solid var(--color-accent)}
-#check .container{max-width:calc(var(--max-prose) + 4rem)}
-#check label.t,#check legend{font-weight:700;display:block;padding:0}
-#check fieldset{border:0;border-bottom:1px solid var(--color-rule);padding:var(--space-3) 0;margin:0;min-width:0}
-#check legend{float:left;width:100%}
-#check fieldset p{clear:both;font-size:.9rem;color:var(--color-ink-muted);margin:0;padding-top:.25rem}
-.opts{display:flex;flex-wrap:wrap;gap:.6rem;margin:.75rem 0}
-.opts label{display:flex;align-items:center;gap:.5rem;background:var(--color-white);border:1px solid var(--color-rule-strong);border-radius:var(--radius-sm);padding:.5rem 1rem;cursor:pointer}
-.opts label:has(:checked){border-color:var(--color-accent-ink);background:var(--color-accent-soft)}
-.opts input{width:17px;height:17px;accent-color:var(--color-accent-ink)}
-#check input[type=text],#check textarea{width:100%;font:inherit;font-size:1rem;line-height:1.6;color:var(--color-ink);background:var(--color-white);border:1px solid var(--color-rule-strong);border-radius:var(--radius-sm);padding:.65rem 1rem}
-#check label.t{margin:var(--space-3) 0 .5rem}
-#out{min-height:17em;margin-bottom:var(--space-2)}
-#msg{color:var(--color-accent-ink);margin:.75rem 0 0;min-height:1.8em}
 </style>
 </head>
 <body class="page">
-<div class="draft"><div class="container"><span>確認用のたたき台です（お客様にはまだ案内していません）。<span class="tbd">黄色の部分</span>は、まだ決まっていない点です。</span><a href="#check">確認欄へ進む</a></div></div>
+<div class="draft"><div class="container"><span>確認用のたたき台です（お客様にはまだ案内していません）。<span class="tbd">黄色の部分</span>は、まだ決まっていない点です。</span></div></div>
 <header class="header"><nav class="nav container" aria-label="グローバルナビゲーション">
 <a href="https://enishi.shikumill.com/" class="wordmark" aria-label="えにし 〜お客様ノート〜 ホームへ"><span class="wordmark__name">えにし</span> <span class="wordmark__sub">〜お客様ノート〜</span></a>
 <button type="button" class="nav__toggle" aria-label="メニューを開く" aria-expanded="false" data-nav-toggle><span class="nav__toggle-bar"></span><span class="nav__toggle-bar"></span><span class="nav__toggle-bar"></span></button>
@@ -150,48 +134,7 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 <div><p class="footer__heading">えにしの販売</p><address class="footer__address">株式会社HTO</address><p class="footer__heading">えにしの提供元・スキャン代行の販売</p><address class="footer__address"><a href="https://shikumill.com/">合同会社シクミル</a></address><p class="footer__heading" style="margin-top:1.25rem">スキャン作業</p><address class="footer__address">フェアリーズインク</address></div>
 </div><div class="footer__bottom"><ul class="footer__legal" role="list"><li><a href="https://enishi.shikumill.com/terms">利用規約</a></li><li><a href="https://enishi.shikumill.com/privacy">プライバシーポリシー</a></li><li><a href="https://enishi.shikumill.com/tokusho">特定商取引法に基づく表記</a></li></ul><p class="footer__copyright">&copy; 2026 えにし 〜お客様ノート〜</p></div></div></footer>
 
-<section id="check" class="section section--accent"><div class="container">
-<p class="eyebrow">For review</p><h2>確認欄</h2>
-<p class="muted mt-2">ここから下は、お客様には見せない部分です。項目ごとに選ぶと、いちばん下に返信文ができます。コピーして LINE に貼ってください。このページからは、どこにも送信されません。</p>
-<form id="f"><label class="t" for="who">お名前</label><input type="text" id="who" autocomplete="off"><div id="items"></div>
-<label class="t" for="free">そのほか、気づいたこと</label><textarea id="free" rows="3"></textarea></form>
-<label class="t" for="out">返信文</label><textarea id="out" readonly></textarea>
-<button type="button" class="btn btn--primary btn--lg" id="copy">返信文をコピーする</button><p id="msg" role="status"></p>
-</div></section>
 <script>
-const Q=[
- ["見出しと全体の雰囲気","「名刺の山は、丸投げ。」と、写真・色合いについて。（えにしのサイトに合わせています）"],
- ["会社の書き方","スキャン作業＝フェアリーズインク、代行の販売・お支払い＝合同会社シクミル、えにし本体の販売＝株式会社HTO。"],
- ["料金","200枚まで500円、以降100枚ごとに50円。税込・返送料込みで、行きの送料はお客様のご負担。"],
- ["流れ","名刺が届く → スキャン → 共有フォルダにPDFを置く → 名刺を返送する。"],
- ["名刺の扱いの約束","鍵のかかる場所で保管、元の順番で返送、データは返送から2週間以内に消去。実際に守れる内容か。"],
- ["かかる日数","仮で「届いてから1週間ほど」。実際の目安は何日か。"],
- ["枚数が多かったとき","申し込みより多く届いた場合に、追加で請求するか、そのまま受けるか。"],
- ["受付開始の時期","いつから受け付けられるか。"]
-];
-const $=id=>document.getElementById(id);
-Q.forEach(([t,d],i)=>{
-  const open=i>=5, a=open?"案がある":"このままでよい", b=open?"相談したい":"直したい";
-  $("items").insertAdjacentHTML("beforeend",`<fieldset><legend>${i+1}. ${t}</legend><p>${d}</p>
-  <div class="opts"><label><input type="radio" name="q${i}" value="${a}">${a}</label><label><input type="radio" name="q${i}" value="${b}">${b}</label></div>
-  <input type="text" id="c${i}" autocomplete="off" aria-label="${t}についてのコメント" placeholder="${open?"案や希望":"直したい内容"}"></fieldset>`);
-});
-function make(){
-  const L=["【名刺スキャン代行 LPの確認】"+($("who").value.trim()||"（お名前）")];
-  Q.forEach(([t],i)=>{
-    const r=document.querySelector(`input[name=q${i}]:checked`), c=$("c"+i).value.trim();
-    L.push(`${i+1}. ${t}：${r?r.value:"未回答"}${c?"／"+c:""}`);
-  });
-  const x=$("free").value.trim(); if(x)L.push("そのほか："+x);
-  $("out").value=L.join("\n"); $("msg").textContent="";
-}
-$("f").addEventListener("input",make);
-$("f").addEventListener("submit",e=>e.preventDefault());
-$("copy").addEventListener("click",async()=>{
-  try{await navigator.clipboard.writeText($("out").value);$("msg").textContent="コピーしました。LINE に貼り付けてください。"}
-  catch(e){$("out").select();$("msg").textContent="コピーできませんでした。上の文を選んでコピーしてください。"}
-});
-make();
 const t=document.querySelector("[data-nav-toggle]"),n=document.querySelector("[data-nav-list]");
 const nav=o=>{n.classList.toggle("is-open",o);t.setAttribute("aria-expanded",o);t.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く")};
 t.addEventListener("click",()=>nav(!n.classList.contains("is-open")));
