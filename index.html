@@ -27,6 +27,12 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 .plan__table th,.plan__table td{display:table-cell;width:auto;padding:.8rem .5rem .8rem 0;font-size:.95rem}
 .plan__table tbody th{color:var(--color-ink);font-weight:700}
 .policy{margin:var(--space-3) 0 0;font-size:.9rem}.policy a{color:var(--color-accent-ink);text-decoration:underline;text-underline-offset:3px}
+/* 3ステップのアイコン。線と色は6コマの絵にそろえる */
+.card--icon{position:relative}
+.card--icon .meta-num{min-height:72px}
+.icon{position:absolute;top:var(--space-3);right:var(--space-4);width:80px;height:80px;fill:none;stroke:var(--color-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.icon .m{fill:var(--color-accent)}.icon .s{fill:var(--color-accent-soft)}.icon .b{fill:var(--color-rule)}.icon .w{fill:var(--color-white)}
+.card--icon .rule{margin:0 0 var(--space-3)}
 /* 6コマの流れ。線と色は本家の変数を使う */
 .koma{list-style:none;padding:0;margin:var(--space-3) 0 0;display:grid;gap:var(--space-3)}
 @media(min-width:640px){.koma{grid-template-columns:repeat(2,1fr)}}
@@ -96,9 +102,9 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 <section id="flow" class="section"><div class="container">
 <div class="head"><p class="eyebrow">Flow</p><h2>ご利用の流れ</h2></div>
 <div class="grid-3">
-<article class="card"><p class="meta-num">01 / 03</p><div class="rule"></div><h3>名刺を送る</h3><p class="muted">お申し込みのあと、メールでご案内する送り先へ名刺をお送りください。束のままでかまいません。</p></article>
-<article class="card"><p class="meta-num">02 / 03</p><div class="rule"></div><h3>スキャンする</h3><p class="muted">担当者が両面をスキャンし、向きやかすれを目で確かめます。</p></article>
-<article class="card"><p class="meta-num">03 / 03</p><div class="rule"></div><h3>データが届く</h3><p class="muted">届いたPDFを、えにしの「名刺を読み取る」で選ぶと、AIが読み取って登録します。名刺は郵送でお返しします。</p></article>
+<article class="card card--icon"><p class="meta-num">01 / 03</p><svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><path class="b" d="M10 30L32 14L54 30V54H10Z"/><rect class="w" x="16" y="9" width="32" height="30" rx="2"/><circle class="m" cx="23" cy="17" r="3.5"/><path d="M30 16h12M21 25h21"/><path class="s" d="M10 30L32 44L54 30V52Q54 54 52 54H12Q10 54 10 52Z"/><path d="M11 53L26 40M53 53L38 40"/></svg><div class="rule"></div><h3>名刺を送る</h3><p class="muted">お申し込みのあと、メールでご案内する送り先へ名刺をお送りください。束のままでかまいません。</p></article>
+<article class="card card--icon"><p class="meta-num">02 / 03</p><svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><rect class="w" x="18" y="6" width="28" height="26" rx="2"/><circle class="m" cx="25" cy="13" r="3"/><path d="M31 13h10M23 20h18"/><path class="s" d="M13 26H51L56 36H8Z"/><rect class="b" x="8" y="36" width="48" height="14" rx="3"/><path d="M15 43h24"/><circle class="m" cx="48" cy="43" r="2.6"/><path class="w" d="M16 50H48L51 57H13Z"/></svg><div class="rule"></div><h3>スキャンする</h3><p class="muted">担当者が両面をスキャンし、向きやかすれを目で確かめます。</p></article>
+<article class="card card--icon"><p class="meta-num">03 / 03</p><svg class="icon" viewBox="0 0 64 64" aria-hidden="true"><rect class="w" x="11" y="12" width="42" height="31" rx="3"/><path class="b" d="M5 43H59L56 50H8Z"/><rect class="s" x="17" y="18" width="18" height="12" rx="1.5"/><circle class="m" cx="21.5" cy="22.5" r="2"/><path d="M26 22h6M20 27h12M17 36h14"/><circle class="m" cx="46" cy="18" r="10"/><path d="M41.5 18l3.2 3.2 6-6.2"/></svg><div class="rule"></div><h3>データが届く</h3><p class="muted">届いたPDFを、えにしの「名刺を読み取る」で選ぶと、AIが読み取って登録します。名刺は郵送でお返しします。</p></article>
 </div>
 <div class="photos"><img class="photo" src="img/envelope.jpg" width="1200" height="675" loading="lazy" alt="封筒に入れた名刺の束"><img class="photo" src="img/scanner.jpg" width="1200" height="675" loading="lazy" alt="名刺をスキャナーに通しているところ"></div>
 <h3 class="mt-6">お申し込みから、名刺が戻るまで</h3>
