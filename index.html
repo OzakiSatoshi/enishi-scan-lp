@@ -24,6 +24,8 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 .plan{max-width:var(--max-prose);margin-top:var(--space-5);padding-top:var(--space-4);border-top:1px solid var(--color-rule-strong)}
 .plan>p{margin:.75rem 0 var(--space-3)}
 .plan .notes{margin-top:var(--space-3)}.plan .notes a{color:var(--color-accent-ink);text-decoration:underline;text-underline-offset:3px}
+.over{margin-top:var(--space-4);padding:var(--space-3);background:var(--color-accent-faint);border:1px solid var(--color-accent-soft);border-radius:var(--radius-md)}
+.over h4{font-family:var(--font-sans);font-size:1.05rem;letter-spacing:0}.over p{margin:.6rem 0 0}.over ul{margin:.5rem 0 0}
 .plan__table th,.plan__table td{display:table-cell;width:auto;padding:.8rem .5rem .8rem 0;font-size:.95rem}
 .plan__table tbody th{color:var(--color-ink);font-weight:700}
 .policy{margin:var(--space-3) 0 0;font-size:.9rem}.policy a{color:var(--color-accent-ink);text-decoration:underline;text-underline-offset:3px}
@@ -124,15 +126,18 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 <p>※ <span class="tbd">お申し込みより枚数が多かったときの扱いは、決まり次第のせます。</span></p>
 </div>
 <div class="plan"><h3>えにしの利用料が、別にかかります</h3>
-<p>スキャンしたデータは、お客様のえにしで読み込みます。1か月に読み取れる枚数は、プランごとに決まっています。無料お試し中は月50枚までなので、それより多いときは有料プランをお申し込みください。</p>
+<p>スキャンしたデータは、お客様のえにしで読み込みます。1か月に読み取れる枚数は、プランごとに決まっています。</p>
 <table class="info-table plan__table"><thead><tr><th scope="col">プラン</th><th scope="col">利用料（税込）</th><th scope="col">読み取りの上限</th></tr></thead><tbody>
 <tr><th scope="row">無料お試し</th><td>0円（初回60日間）</td><td>月50枚</td></tr>
 <tr><th scope="row">Solo</th><td>月額 2,000円</td><td>月200枚</td></tr>
 <tr><th scope="row">Pro</th><td>月額 4,000円</td><td>月500枚</td></tr>
 <tr><th scope="row">Business</th><td>月額 12,000円〜</td><td>月2,000枚</td></tr>
 </tbody></table>
-<div class="notes"><p>※ 上限を超えた分は、その月には読み込めません。翌月以降に分けて読み込んでいただきます。たとえば500枚なら、Solo は3か月、Pro は1か月です。</p>
-<p>※ 上限には、ふだんの名刺の読み取りも含みます。名刺は表裏1組で1枚と数えます。</p>
+<div class="over"><h4>上限より多い名刺を送っていただいた場合</h4>
+<p><strong>お預かりした名刺は、プランの上限にかかわらず、すべてスキャンしてお返しします。</strong>スキャンしたPDFも、全部の枚数分をお渡しします。</p>
+<p>えにしで読み込めるのは、プランの上限までです。残りを読み込むには、お客様のほうで、次のどちらかをお願いします。</p>
+<ul><li>上限の多いプランに変更して、続きを読み込む</li><li>プランはそのままで、翌月以降に分けて読み込む（500枚なら、Solo で3か月）</li></ul></div>
+<div class="notes"><p>※ 上限には、ふだんの名刺の読み取りも含みます。名刺は表裏1組で1枚と数えます。</p>
 <p>※ 年額のお支払いなど、くわしくは<a href="https://enishi.shikumill.com/#pricing">えにしの料金</a>をご覧ください。</p></div></div></div></section>
 
 <section id="safe" class="section"><div class="container"><div class="prose">
@@ -156,7 +161,7 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 <div class="head"><p class="eyebrow">FAQ</p><h2>よくあるご質問</h2></div>
 <div class="faq">
 <details open><summary>どのくらいの日数がかかりますか？</summary><p><span class="tbd">名刺が届いてから1週間ほど（仮）</span>でデータをお渡しします。</p></details>
-<details><summary>一度に全部、えにしに読み込めますか？</summary><p>プランごとに、月の上限があります（無料お試し中は50枚、Solo は200枚、Pro は500枚、Business は2,000枚）。上限を超える分は、翌月以降に分けて読み込んでいただきます。</p></details>
+<details><summary>一度に全部、えにしに読み込めますか？</summary><p>プランごとに、月の上限があります（無料お試し中は50枚、Solo は200枚、Pro は500枚、Business は2,000枚）。名刺は上限にかかわらずすべてスキャンしてお渡ししますので、上限を超える分は、プランを変更するか、翌月以降に分けて読み込んでください。</p></details>
 <details><summary>無料お試し中でも頼めますか？</summary><p>はい。ただし、無料お試し中にえにしで読み込めるのは、月50枚までです。残りの名刺は、有料プランをお申し込みいただくと読み込めます。お試し期間（初回60日間）が終わったあとも使うには、有料プランが必要です。</p></details>
 <details><summary>すでにえにしを使っています。代行だけ頼めますか？</summary><p>はい。代行だけのお申し込みも用意します。</p></details>
 </div></div></section>
