@@ -20,6 +20,12 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 .btn--wait{background:var(--color-rule);border:1px solid var(--color-rule-strong);color:var(--color-ink-muted);cursor:default}
 .hero__price{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1rem;margin:0}
 .hero__price b{font-family:var(--font-serif);font-size:clamp(2.4rem,6vw,3.25rem);line-height:1.2;color:var(--color-accent-ink)}
+.hero__plan{font-size:.9rem;color:var(--color-ink-muted);margin:.5rem 0 0}
+.plan{max-width:var(--max-prose);margin-top:var(--space-5);padding-top:var(--space-4);border-top:1px solid var(--color-rule-strong)}
+.plan>p{margin:.75rem 0 var(--space-3)}
+.plan .notes{margin-top:var(--space-3)}.plan .notes a{color:var(--color-accent-ink);text-decoration:underline;text-underline-offset:3px}
+.plan__table th,.plan__table td{display:table-cell;width:auto;padding:.8rem .5rem .8rem 0;font-size:.95rem}
+.plan__table tbody th{color:var(--color-ink);font-weight:700}
 .split{display:grid;gap:var(--space-5);align-items:center}
 @media(min-width:900px){.split{grid-template-columns:1fr 1fr}}
 .photo{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--color-rule);border-radius:var(--radius-md)}
@@ -55,6 +61,7 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 <h1 class="hero__title">たまった名刺を、<br>送るだけ。</h1>
 <p class="hero__description">お預かりした名刺を1枚ずつスキャンして、「えにし」で読み込めるデータにします。名刺はすべてお返しします。</p>
 <p class="hero__price"><span>200枚まで</span><b>500円</b><span class="muted">以降 100枚ごとに50円</span></p>
+<p class="hero__plan">このほかに、えにしの利用料（月額2,000円〜・税込）がかかります。</p>
 <div class="hero__cta"><span class="btn btn--wait btn--lg">受付は準備中です</span><a href="#flow" class="btn btn--ghost">ご利用の流れを見る →</a></div>
 <div class="hero__badges"><span class="badge">税込・返送料込み</span><span class="badge">名刺はすべてお返し</span><span class="badge">スキャナーは不要</span></div>
 </div></div></section>
@@ -82,7 +89,7 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 </div></section>
 
 <section id="price" class="section section--surface"><div class="container">
-<div class="prose"><p class="eyebrow">Pricing</p><h2>料金</h2><p class="muted mt-2">名刺をお返しする送料を含みます。</p></div>
+<div class="prose"><p class="eyebrow">Pricing</p><h2>料金</h2><p class="muted mt-2">スキャン代行の料金です。名刺をお返しする送料を含みます。<strong>えにしの利用料は含みません。</strong></p></div>
 <div class="pricing-grid">
 <article class="price-card"><h3 class="price-card__name">200枚まで</h3><p class="price-card__price"><span class="price-card__amount">¥500</span> <span class="price-card__unit">（税込）</span></p><p class="price-card__year">基本の料金</p></article>
 <article class="price-card"><h3 class="price-card__name">300枚まで</h3><p class="price-card__price"><span class="price-card__amount">¥550</span> <span class="price-card__unit">（税込）</span></p><p class="price-card__year">200枚を超えた100枚分 50円</p></article>
@@ -91,9 +98,18 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 </div>
 <div class="notes">
 <p>※ お送りいただくときの送料は、お客様のご負担です。</p>
-<p>※ 読み込みには、えにしの有料プランが必要です。プランといっしょに申し込めて、お支払いは1回です。</p>
 <p>※ <span class="tbd">お申し込みより枚数が多かったときの扱いは、決まり次第のせます。</span></p>
-</div></div></section>
+</div>
+<div class="plan"><h3>えにしの利用料が、別にかかります</h3>
+<p>スキャンしたデータの読み込みには、えにしの有料プランが必要です。1か月に読み取れる枚数は、プランごとに決まっています。</p>
+<table class="info-table plan__table"><thead><tr><th scope="col">プラン</th><th scope="col">利用料（税込）</th><th scope="col">読み取りの上限</th></tr></thead><tbody>
+<tr><th scope="row">Solo</th><td>月額 2,000円</td><td>月200枚</td></tr>
+<tr><th scope="row">Pro</th><td>月額 4,000円</td><td>月500枚</td></tr>
+<tr><th scope="row">Business</th><td>月額 12,000円〜</td><td>月2,000枚</td></tr>
+</tbody></table>
+<div class="notes"><p>※ 上限を超えた分は、その月には読み込めません。翌月以降に分けて読み込んでいただきます。たとえば500枚なら、Solo は3か月、Pro は1か月です。</p>
+<p>※ 上限には、ふだんの名刺の読み取りも含みます。名刺は表裏1組で1枚と数えます。</p>
+<p>※ 年額のお支払いなど、くわしくは<a href="https://enishi.shikumill.com/#pricing">えにしの料金</a>をご覧ください。</p></div></div></div></section>
 
 <section id="safe" class="section"><div class="container"><div class="prose">
 <p class="eyebrow">Safety</p><h2>名刺の取り扱い</h2>
@@ -114,7 +130,7 @@ html{scroll-padding-top:calc(var(--header-h) + var(--space-2))}
 <div class="head"><p class="eyebrow">FAQ</p><h2>よくあるご質問</h2></div>
 <div class="faq">
 <details open><summary>どのくらいの日数がかかりますか？</summary><p><span class="tbd">名刺が届いてから1週間ほど（仮）</span>でデータをお渡しします。</p></details>
-<details><summary>一度に全部、えにしに読み込めますか？</summary><p>えにしで読み取れる枚数には、月ごとの上限があります（Solo は200枚、Pro は500枚）。上限を超える分は、翌月以降に分けて読み込んでいただきます。</p></details>
+<details><summary>一度に全部、えにしに読み込めますか？</summary><p>プランごとに、月の上限があります（Solo は200枚、Pro は500枚、Business は2,000枚）。上限を超える分は、翌月以降に分けて読み込んでいただきます。</p></details>
 <details><summary>無料お試し中でも頼めますか？</summary><p>代行のご利用には、有料プランのお申し込みが必要です。</p></details>
 <details><summary>すでにえにしを使っています。代行だけ頼めますか？</summary><p>はい。代行だけのお申し込みも用意します。</p></details>
 <details><summary>名刺はどうやって送ればいいですか？</summary><p>追跡番号が付くクリックポストやレターパックが便利です。送り先の住所は、お申し込みのあとにご案内します。</p></details>
